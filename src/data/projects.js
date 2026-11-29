@@ -1,5 +1,4 @@
-// Curated details below enrich repositories loaded from GitHub and preserve
-// project work that does not currently have a public repository.
+// Curated project details and screenshots for the portfolio Projects section.
 // - Set "featured: true" on at most one project to show it in the large
 //   featured layout at the top of the Projects section.
 // - "images" is an array that can hold one or several screenshots. With more
@@ -138,6 +137,24 @@ export const projects = [
       "Reporting and analytics",
     ],
     github: "https://github.com/andreacleopatra058-code/DYNAMIC-HOSPITAL-QUEUE-MANAGEMENT-SYSTEM",
+    demo: null,
+  },
+  {
+    id: "hospital-appointment-system",
+    type: "web",
+    featured: false,
+    name: "Hospital Appointment System",
+    description:
+      "A Hospital Appointment Management System developed using Python and Django to streamline patient appointment booking, doctor scheduling, and hospital appointment management.",
+    images: ["/placeholder-project.svg"],
+    technologies: ["Python", "Django", "HTML"],
+    features: [
+      "Patient appointment booking",
+      "Doctor scheduling",
+      "Hospital appointment management",
+    ],
+    github:
+      "https://github.com/andreacleopatra058-code/HOSPITAL-APPOINTMENT-SYSTEM",
     demo: null,
   },
   {
