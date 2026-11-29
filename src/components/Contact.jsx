@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Check, Copy, FileText } from "lucide-react";
+import { Check, Copy, FileText, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
 import { siteConfig } from "../data/siteConfig";
 
@@ -31,13 +31,22 @@ export default function Contact() {
         </p>
 
         <div className="mt-8 flex max-w-xl flex-col gap-3 sm:flex-row sm:items-stretch">
-          <p className="mono flex-1 select-all break-all rounded-lg border border-white/25 bg-white/5 px-4 py-3 text-sm">
+          <a
+            href={`mailto:${siteConfig.email}`}
+            className="mono flex-1 select-all break-all rounded-lg border border-white/25 bg-white/5 px-4 py-3 text-sm hover:bg-white/10 focus-ring"
+          >
             {siteConfig.email}
-          </p>
+          </a>
+          <a
+            href={`mailto:${siteConfig.email}`}
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-[var(--color-ink)] transition-opacity hover:opacity-90 focus-ring"
+          >
+            <Mail size={16} /> Email me
+          </a>
           <button
             type="button"
             onClick={copyEmail}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-[var(--color-ink)] transition-opacity hover:opacity-90 focus-ring"
+            className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-ring"
           >
             {copied ? <Check size={16} /> : <Copy size={16} />}
             {copied ? "Copied!" : "Copy email"}
@@ -45,10 +54,10 @@ export default function Contact() {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-3">
-          <a href={siteConfig.linkedin} target="_blank" rel="noreferrer" className={onDark}>
+          <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer" className={onDark}>
             <LinkedinIcon size={16} /> LinkedIn
           </a>
-          <a href={siteConfig.github} target="_blank" rel="noreferrer" className={onDark}>
+          <a href={siteConfig.github} target="_blank" rel="noopener noreferrer" className={onDark}>
             <GithubIcon size={16} /> GitHub
           </a>
           <a href={siteConfig.cvPath} target="_blank" rel="noopener noreferrer" className={onDark}>

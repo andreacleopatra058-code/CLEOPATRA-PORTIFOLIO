@@ -5,12 +5,12 @@ export const siteConfig = {
   role: "Software Developer & Computer Networks Enthusiast",
   location: "Dar es Salaam, Tanzania",
 
-  email: "Cleopatraandrea058@gmail.com",
+  email: "andreacleopatra058@gmail.com",
   phone: "+255 617 654 955",
 
-  github: "https://github.com/cleopatra-samwel",
+  github: "https://github.com/andreacleopatra058-code",
 
-  linkedin: "https://www.linkedin.com/in/cleopatra-samwel-7bb92a353",
+  linkedin: "https://www.linkedin.com/in/cleopatra-samwel-67b48a450/",
   // CV is opened in a new tab (view only) from the Contact section.
   cvPath: "/Cleopatra_Andrea_CV.pdf",
   hasProfilePhoto: false,

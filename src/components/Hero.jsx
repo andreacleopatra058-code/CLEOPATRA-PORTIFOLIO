@@ -20,7 +20,7 @@ const nowRows = [
 
 const openTo = ["Software Developer", "Network Engineer", "Internship", "Remote"];
 
-export default function Hero() {
+export default function Hero({ projectCount = projects.length }) {
   return (
     <section id="home" className="py-14 md:py-20">
       <div className="container-page grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
@@ -48,7 +48,9 @@ export default function Hero() {
             {stats.map((s) => (
               <div key={s.label} className="card p-4">
                 <dt className="sr-only">{s.label}</dt>
-                <dd className="font-display text-3xl font-bold">{s.value}</dd>
+                <dd className="font-display text-3xl font-bold">
+                  {s.label === "Projects built" ? projectCount : s.value}
+                </dd>
                 <p className="mt-1 text-xs leading-snug text-[var(--color-muted)]" aria-hidden="true">
                   {s.label}
                 </p>

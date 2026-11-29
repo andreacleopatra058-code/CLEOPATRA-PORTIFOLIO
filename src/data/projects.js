@@ -1,4 +1,5 @@
-// Add new projects by copying an object below.
+// Curated details below enrich repositories loaded from GitHub and preserve
+// project work that does not currently have a public repository.
 // - Set "featured: true" on at most one project to show it in the large
 //   featured layout at the top of the Projects section.
 // - "images" is an array that can hold one or several screenshots. With more
@@ -7,8 +8,8 @@
 //   src/assets/images/projects/ (jpg, jpeg or png, sorted by filename) —
 //   just drop new files into the folder. A project with no screenshots yet
 //   falls back to "/placeholder-project.svg".
-// - Leave "github" or "demo" as null if a link isn't ready yet; the
-//   button will show as disabled instead of linking to a fake URL.
+// - Leave "github" or "demo" as null if a link isn't ready; unavailable
+//   project links are hidden rather than pointing to a placeholder.
 
 // Sorts the modules returned by import.meta.glob by file path, so the
 // screenshot order is always alphabetical by filename.
@@ -76,14 +77,14 @@ export const projects = [
       "An online store for Medicube skincare products (in progress). Customers browse and choose products, add them to a cart, pay online and have their order delivered to their location.",
     // No screenshots yet — add files to src/assets/images/projects/medicube-ecommerce/
     images: medicubeImages.length ? medicubeImages : ["/placeholder-project.svg"],
-    technologies: ["E-commerce", "Shopping Cart", "Online Checkout", "Delivery"],
+    technologies: ["JavaScript", "PHP", "CSS", "HTML"],
     features: [
       "Product browsing and selection",
       "Shopping cart",
       "Online purchase and checkout",
       "Delivery to the customer's location",
     ],
-    github: null,
+    github: "https://github.com/andreacleopatra058-code/MEDICUBE-SKINCARE",
     demo: null,
   },
   {
@@ -118,14 +119,12 @@ export const projects = [
       : ["/placeholder-project.svg"],
     technologies: [
       "React",
-      "Vite",
       "Tailwind CSS",
-      "Ant Design",
       "Laravel",
-      "PostgreSQL",
-      "Laravel Sanctum",
-      "Laravel Reverb / WebSockets",
-      "Howler.js",
+      "Laravel Reverb",
+      "Ant Design",
+      "PHP",
+      "Blade",
     ],
     features: [
       "Patient registration",
@@ -138,7 +137,7 @@ export const projects = [
       "Role-based dashboards",
       "Reporting and analytics",
     ],
-    github: "https://github.com/cleopatra-samwel/DYNAMIC-HOSPITAL-QUEUE-MANAGEMENT-SYSTEM",
+    github: "https://github.com/andreacleopatra058-code/DYNAMIC-HOSPITAL-QUEUE-MANAGEMENT-SYSTEM",
     demo: null,
   },
   {
@@ -147,28 +146,29 @@ export const projects = [
     featured: true,
     name: "Project Management System",
     description:
-      "A project management system designed to manage project registration, planning, review, approval, implementation, and project-related documentation.",
+      "Designed to streamline project planning, implementation tracking, document management, workflow approvals, and project monitoring through role-based access control.",
     images: projectManagementImages,
     technologies: [
-      "React",
+      "React 19",
       "Vite",
-      "Tailwind CSS",
-      "Ant Design",
-      "Redux Toolkit",
-      "Laravel",
+      "Laravel 13",
       "PostgreSQL",
-      "Laravel Sanctum",
+      "JavaScript",
+      "PHP",
+      "Blade",
+      "CSS",
+      "HTML",
     ],
     features: [
-      "Project registration and planning",
-      "Project review and approval",
-      "Requirements management",
-      "Implementation planning",
-      "Project documentation",
-      "Role-based workflows",
+      "Project planning",
+      "Implementation tracking",
+      "Project document management",
+      "Workflow approvals",
+      "Project monitoring",
+      "Role-based access control",
     ],
-    github: "https://github.com/edortie03/Project-Management-System",
-    demo: null,
+    github: "https://github.com/andreacleopatra058-code/PROJECT-MANAGEMENT-SYSTEM",
+    demo: "http://147.182.164.148/",
   },
   {
     id: "smart-waste-bin",
@@ -229,6 +229,7 @@ export const projects = [
       "Relay Module",
       "Buzzer",
       "Arduino IDE (C/C++)",
+      "C++",
     ],
     features: [
       "Real-time voltage, current and power monitoring",
@@ -239,7 +240,7 @@ export const projects = [
       "Live sensor data output via serial communication",
       "Calibrated sensors (voltage error below 1%, current error below 3%)",
     ],
-    github: "https://github.com/cleopatra-samwel/SMART_ENERGY_MONITORING",
+    github: "https://github.com/andreacleopatra058-code/SMART-ENERGY-MONITORING-SYSTEM",
     demo: null,
   },
 ];
